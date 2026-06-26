@@ -1,0 +1,9 @@
+/* Visual Studio Settings File */
+{
+  "environment.accounts.authenticateAcrossAllTenants": true,
+  "environment.documents.autoSave": true,
+  "environment.documents.saveWithSpecificEncoding": false,
+  "environment.documents.saveEncoding": "IBM863;863",
+  "environment.security.certificates.enabled": true,
+  "environment.security.certificates.shouldWarnStatusUnknown": true
+}

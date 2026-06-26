@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../WindowsFormsApp2/WindowsFormsApp2.csproj" Id="40bc751c-7a12-49aa-ad9a-943b06d2207a" />
+  <Project Path="WindowsFormsApp1.csproj" Id="5f68cf2e-3721-40d3-9395-64b75e7af3b9">
+    <BuildDependency Project="../WindowsFormsApp2/WindowsFormsApp2.csproj" />
+  </Project>
+</Solution>
